@@ -1,0 +1,27 @@
+.rulesGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+}
+
+.ruleCard {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    border-left: 3px solid var(--primary-color);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.5s;
+}
+
+.ruleCard:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 20px var(--shadow-color), 0 0 20px rgba(var(--primary-color-rgb), 0.1);
+}
+
+.ruleCard.forbidden {
+    border-left-color: var(--red);
+}
+
+.ruleCard.forbidden strong {
+    color: var(--red);
+}

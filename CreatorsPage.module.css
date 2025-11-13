@@ -1,0 +1,59 @@
+.creatorsSection {
+    margin-bottom: 35px;
+}
+
+.adminList {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 16px;
+}
+
+.creatorItem {
+    background-color: var(--card-bg);
+    padding: 12px 18px;
+    border-radius: 8px;
+    border-left: 3px solid var(--mauve);
+}
+
+.creatorItem strong {
+    color: var(--primary-color);
+}
+
+.builderList {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.builderItem {
+    background-color: var(--card-bg-hover);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--subtle-text);
+    transition: all 0.2s ease;
+}
+
+.builderItem:hover {
+    color: var(--text-color);
+    transform: translateY(-2px);
+    box-shadow: 0 0 15px rgba(var(--primary-color-rgb), 0.2);
+}
+
+/* Стили для нового блока, как на MainPage */
+.infoCard {
+    background-color: var(--info-card-bg);
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 40px;
+}
+
+.infoCard p {
+    margin: 10px 0 0;
+    color: var(--subtle-text);
+    line-height: 1.6;
+}

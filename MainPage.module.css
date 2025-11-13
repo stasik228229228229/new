@@ -1,0 +1,84 @@
+
+
+.ipList {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.ipItem {
+    background-color: var(--card-bg);
+    padding: 15px 20px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.3s ease, background-color 0.5s;
+}
+
+.ipItem:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(var(--primary-color-rgb), 0.2);
+}
+
+.ipItem.copied {
+    border-color: var(--green);
+    color: var(--green);
+}
+
+.warning {
+    background-color: rgba(238, 212, 159, 0.1);
+    border: 1px solid var(--yellow);
+    color: var(--yellow);
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+
+body.light-theme .warning {
+    background-color: rgba(255, 149, 0, 0.1);
+}
+
+.infoCard {
+    background-color: var(--info-card-bg);
+    border: 1px solid var(--border-color);
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 40px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.5s;
+}
+
+.infoCard:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px var(--shadow-color);
+}
+
+.infoCard p {
+    margin: 10px 0 0;
+    color: var(--subtle-text);
+    line-height: 1.6;
+    transition: color 0.5s;
+}
+
+.infoCard p:first-of-type {
+    margin-top: 0;
+}
+
+.infoCard a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.5s;
+}
+
+.infoCard a:hover {
+    text-decoration: underline;
+}
+
+.infoCard .note {
+    font-size: 14px;
+    margin-top: 20px;
+}
